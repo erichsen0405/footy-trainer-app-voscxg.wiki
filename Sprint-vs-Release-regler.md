@@ -1,71 +1,93 @@
-Sprint ≠ Release
-Sprint
+---
+name: Sprint vs Release
+about: Forskellen på sprints og releases – og hvordan de bruges sammen
+---
 
-Tidsboks (fx 1–2 uger)
+## Sprint ≠ Release
+Et sprint og en release er **to forskellige ting** med hvert sit formål.
 
-Formål: færdiggøre arbejde
+---
 
-Output: færdige issues
+## Sprint
 
-Resultat: potentielt releasable code
-(ikke nødvendigvis released)
+### Definition
+- Tidsboks (fx 1–2 uger)
 
-Release
+### Formål
+- At færdiggøre arbejde
 
-En bevidst beslutning
+### Output
+- Færdige issues
 
-Samling af færdige ændringer
+### Resultat
+- Potentielt releasable code  
+  *(ikke nødvendigvis released)*
 
-Output: ny version (v1.1, v1.2 osv.)
+---
 
-Hvornår giver sprint → release mening?
+## Release
 
-I er tidlig fase / hurtigt tempo
+### Definition
+- En bevidst beslutning
 
-Små ændringer
+### Formål
+- At levere færdige ændringer til brugerne
 
-App Store / web tillader hyppige releases
+### Output
+- Ny version  
+  (fx `v1.1`, `v1.2`)
 
-Ingen tunge godkendelsesflows
+---
 
-➡️ Ja, så kan hvert sprint ende i en release
-Men det er et valg – ikke en regel.
+## Hvornår giver sprint → release mening?
+Et sprint **kan** ende i en release når:
 
-Hvornår bør sprint ≠ release?
+- I er i tidlig fase / kører hurtigt tempo
+- Ændringerne er små
+- App Store / web tillader hyppige releases
+- Der er ingen tunge godkendelsesflows
 
-Større features går over flere sprints
+➡️ I disse tilfælde **kan hvert sprint ende i en release**  
+Men det er et valg – **ikke en regel**.
 
-I vil samle ændringer
+---
 
-Afventer feedback / test / review
+## Hvornår bør sprint ≠ release?
+Sprint og release bør adskilles når:
 
-App Store releases tager tid
+- Større features går over flere sprints
+- I vil samle flere ændringer i én levering
+- I afventer feedback, test eller review
+- App Store releases tager tid
 
-➡️ Her kan 2–4 sprints føre til én release.
+➡️ Her kan **2–4 sprints føre til én release**.
 
-Praktisk tommelfingerregel (brug denne)
+---
 
-Sprint-milestones = arbejde
-Sprint 12, Sprint 13
+## Praktisk tommelfingerregel (brug denne)
 
-Release-milestones = levering
-v1.3
+### Sprint-milestones = arbejde
+- `Sprint 12`
+- `Sprint 13`
+
+### Release-milestones = levering
+- `v1.3`
 
 Et issue kan:
+- ligge i `Sprint 12`
+- senere blive en del af `v1.3`
 
-ligge i Sprint 12
+---
 
-senere blive en del af v1.3
+## Anbefalet setup
 
-Anbefalet setup (simpelt)
+- Brug **Sprint-milestones** til planlægning
+- Brug **Release-milestones** kun når I faktisk shipper
+- Luk sprint → flyt færdige issues
+- Opret release **kun når I er klar**
 
-Brug Sprint-milestones til planlægning
+---
 
-Brug Release-milestones kun når I faktisk shipper
-
-Luk sprint → flyt færdige issues
-
-Opret release kun når I er klar
-
-Kort sagt:
-Sprint handler om tempo. Release handler om levering.
+## Kort sagt
+**Sprint handler om tempo.**  
+**Release handler om levering.**
