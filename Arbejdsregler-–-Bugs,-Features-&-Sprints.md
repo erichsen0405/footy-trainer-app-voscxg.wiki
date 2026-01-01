@@ -1,33 +1,35 @@
 Formål
 
 At holde fuldt overblik over udvikling uden tunge processer.
+
 Én sandhed: GitHub Issues + Projects + Milestones.
 
-1. Grundprincipper (ikke til diskussion)
+Grundprincipper (ikke til diskussion)
 
 Alt arbejde starter med en Issue
 
-Bug, feature, forbedring, tech debt
+Bug, feature, enhancement eller tech debt
 
 Én issue = ét problem
 
 Ingen kode uden issue
 
-Alle issues har:
+Alle issues skal have:
 
 Label(s)
 
 Milestone
 
-Issues flyttes på boardet – ikke gættet i hovedet
+Issues flyttes på Project boardet
+→ status gættes ikke i hovedet
 
-2. Issue-typer
+Issue-typer
 
-Brug skabelonerne.
+Brug altid de definerede skabeloner.
 
 Bug
 
-Når noget:
+Bruges når noget:
 
 crasher
 
@@ -39,24 +41,24 @@ bryder forventet adfærd
 
 Feature
 
-Når noget:
+Bruges når noget:
 
 ikke findes endnu
 
 udvider eksisterende funktionalitet
 
-giver ny bruger-værdi
+skaber ny bruger-værdi
 
 Enhancement / Tech debt
 
-Når noget:
+Bruges når noget:
 
 virker, men er dårligt / langsomt / grimt
 
-skal refaktoreres eller forenkles
+skal refaktoreres, ryddes op eller forenkles
 
-3. Labels (hvordan de bruges)
-Type (altid én)
+Labels – sådan bruges de
+Type (altid præcis én)
 
 bug
 
@@ -66,7 +68,7 @@ enhancement
 
 tech-debt
 
-Prioritet (altid én)
+Prioritet (altid præcis én)
 
 priority: high – blokerer brugere / release
 
@@ -76,22 +78,34 @@ priority: low – nice-to-have
 
 Platform (hvis relevant)
 
-ios, android, web, backend
+ios
 
-4. Milestones (det vigtigste)
+android
+
+web
+
+backend
+
+Milestones (det vigtigste)
 Hvad er en milestone?
 
-En forpligtelse, ikke en ønskeliste.
+En forpligtelse – ikke en ønskeliste.
 
 Typer
 
 Sprint-baseret
 
-Sprint 1, Sprint 2, Sprint 3
+Sprint 1
+
+Sprint 2
+
+Sprint 3
 
 Release-baseret
 
-v1.0, v1.1
+v1.0
+
+v1.1
 
 Regler
 
@@ -105,9 +119,9 @@ Når et sprint starter:
 
 Issues flyttes fra Backlog → Sprint X
 
-Et sprint er lukket, når milestone er lukket
+Et sprint er lukket, når milestonen er lukket
 
-5. Sprints – sådan kører vi dem
+Sprints – sådan kører vi dem
 Sprint-længde
 
 1–2 uger (vælg én og hold fast)
@@ -133,32 +147,35 @@ In Review
 
 Done
 
-Blokeret arbejde mærkes med blocked
+Blokeret arbejde mærkes med:
+
+blocked
 
 Sprint slut
 
 Sprint afsluttes ved at:
 
-lukke milestone
+lukke milestonen
 
 Ikke-færdige issues:
 
 flyttes til næste sprint
+eller
 
-eller tilbage til Backlog
+flyttes tilbage til Backlog
 
 Ingen “næsten færdige”.
 
-6. Project Board (kanban-regler)
+Project Board – Kanban-regler
 Kolonner
 
 Backlog – ikke startet
 
 In Progress – der arbejdes aktivt
 
-In Review – klar til test/review
+In Review – klar til test / review
 
-Done – færdig + lukket
+Done – færdig og lukket
 
 Regler
 
@@ -166,9 +183,11 @@ En person må maks have:
 
 1–2 issues i In Progress
 
-“Done” = issue er lukket
+“Done” betyder:
 
-7. Hvornår er en issue færdig?
+issue er lukket
+
+Hvornår er en issue færdig?
 
 En issue må kun lukkes når:
 
@@ -182,15 +201,15 @@ løst
 
 eller oprettet som nye issues
 
-Luk med en kort kommentar:
+Luk altid med en kort kommentar, fx:
 
 Løst ved X. Testet på iOS og Android.
 
-8. Commit-regel (kort)
+Commit-regel (kort)
 
 Hvis relevant:
 
-Brug issue-reference:
+Brug issue-reference i commits:
 
 Fixes #42
 
@@ -198,7 +217,7 @@ Closes #17
 
 Automatisk lukning er tilladt – og anbefalet.
 
-9. Det vi ikke gør
+Det vi ikke gør
 
 Ingen arbejde uden issue
 
@@ -208,9 +227,9 @@ Ingen mega-issues med 10 problemer
 
 Ingen uendelige sprints
 
-10. Minimumssetup (opsummering)
+Minimumssetup (opsummering)
 
-For at systemet virker, skal vi kun bruge:
+For at systemet virker, bruger vi kun:
 
 GitHub Issues
 
@@ -222,10 +241,10 @@ Milestones
 
 Alt andet er støj.
 
-Hvis du vil, kan næste step være:
+Mulige næste skridt
 
-en færdig Sprint 0 / Sprint 1 plan ud fra jeres nuværende bugs
+Færdig Sprint 0 / Sprint 1-plan baseret på aktuelle bugs
 
-en bug → sprint prioritering baseret på impact
+Bug → sprint-prioritering baseret på impact
 
-en ”hvornår er noget release-klart”-regel
+Klar regel for “hvornår er noget release-klart”
